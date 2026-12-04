@@ -2,8 +2,6 @@
 
 A minimal, always-on-top daily planner built with Python and Tkinter. Keep track of up to five tasks for the day: they reset automatically at midnight (Europe/Rome time), and a live countdown shows how long until the next reset.
 
-![Goth Planning screenshot](screengothplanning.png)
-
 ## Features
 
 - Five task slots for your daily to-dos
